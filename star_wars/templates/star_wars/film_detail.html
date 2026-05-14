@@ -1,0 +1,15 @@
+﻿{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow mt-4">
+    <div class="card-body">
+        <h2>🎬 {{ film.title }}</h2>
+        <hr>
+        <p><strong>Епізод:</strong> {{ film.episode_id }}</p>
+        <p><strong>Режисер:</strong> {{ film.director }}</p>
+        <p><strong>Продюсер:</strong> {{ film.producer }}</p>
+        <p><strong>Дата виходу:</strong> {{ film.release_date }}</p>
+        <p class="mt-3"><em>{{ film.opening_crawl }}</em></p>
+        <button class="btn btn-dark mt-3" onclick="history.back()">Повернутись</button>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,15 @@
+﻿{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow mt-4 border-success">
+    <div class="card-body">
+        <h2 class="text-success">👤 {{ character.name }}</h2>
+        <hr>
+        <p><strong>Рік народження:</strong> {{ character.birth_year }}</p>
+        <p><strong>Стать:</strong> {{ character.gender }}</p>
+        <p><strong>Зріст:</strong> {{ character.height }} см</p>
+        <p><strong>Вага:</strong> {{ character.mass }} кг</p>
+        <p><strong>Колір волосся:</strong> {{ character.hair_color }}</p>
+        <button class="btn btn-dark mt-3" onclick="history.back()">Повернутись</button>
+    </div>
+</div>
+{% endblock %}

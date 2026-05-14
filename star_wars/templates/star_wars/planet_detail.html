@@ -1,0 +1,15 @@
+﻿{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow mt-4 border-info">
+    <div class="card-body">
+        <h2 class="text-info">🪐 {{ planet.name }}</h2>
+        <hr>
+        <p><strong>Клімат:</strong> {{ planet.climate }}</p>
+        <p><strong>Рельєф (Terrain):</strong> {{ planet.terrain }}</p>
+        <p><strong>Населення:</strong> {{ planet.population }}</p>
+        <p><strong>Гравітація:</strong> {{ planet.gravity }}</p>
+        <p><strong>Діаметр:</strong> {{ planet.diameter }} км</p>
+        <button class="btn btn-dark mt-3" onclick="history.back()">Повернутись</button>
+    </div>
+</div>
+{% endblock %}

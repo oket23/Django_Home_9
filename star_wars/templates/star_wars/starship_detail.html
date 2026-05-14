@@ -1,0 +1,16 @@
+﻿{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow mt-4 border-warning">
+    <div class="card-body">
+        <h2 class="text-warning">{{ starship.name }}</h2>
+        <hr>
+        <p><strong>Модель:</strong> {{ starship.model }}</p>
+        <p><strong>Виробник:</strong> {{ starship.manufacturer }}</p>
+        <p><strong>Вартість (у кредитах):</strong> {{ starship.cost_in_credits }}</p>
+        <p><strong>Екіпаж:</strong> {{ starship.crew }}</p>
+        <p><strong>Пасажири:</strong> {{ starship.passengers }}</p>
+        <p><strong>Клас гіпердвигуна:</strong> {{ starship.hyperdrive_rating }}</p>
+        <button class="btn btn-dark mt-3" onclick="history.back()">Повернутись</button>
+    </div>
+</div>
+{% endblock %}
